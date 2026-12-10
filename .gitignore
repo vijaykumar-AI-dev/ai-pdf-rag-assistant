@@ -1,0 +1,17 @@
+﻿.env
+.env.*
+!.env.example
+
+chroma_db/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.vscode/
+.streamlit/secrets.toml
+
+*.log
+
+# PDF documents - excluded for now
+*.pdf
